@@ -3,4 +3,4 @@
 * [[Publications]]
 * [[Software libraries]]
 * [[Software applications]]  
-  * ArcGIS and geodesic
+  * [[ArcGIS and geodesic]]
