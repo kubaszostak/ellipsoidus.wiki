@@ -1,2 +1,0 @@
-#howto
-[[images/img.bmp]]
