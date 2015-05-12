@@ -1,5 +1,3 @@
-# WIKI
-
 With Ellipsoidus You can made geodetic calculation on ellipsoid surface. Calculate distance, azimuth between Latitude/Longitude points. Calculate line paraller to other on ellipsoid surface.
 
 
