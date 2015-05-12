@@ -1,5 +1,3 @@
-﻿## ArcGIS and geodesic
-
 ### Buffer
 ArcGIS The [Buffer](http://resources.arcgis.com/en/help/main/10.1/index.html#//000800000019000000) tool creates **true geodesic buffers** for line and polygon input data **since version 10.2**. Prior to 10.1, only input point features would create geodesic buffers.  
 [More info...](http://resources.arcgis.com/en/help/main/10.1/index.html#//016w0000002s000000)
