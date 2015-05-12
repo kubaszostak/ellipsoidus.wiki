@@ -7,7 +7,7 @@ ArcGIS The [Buffer](http://resources.arcgis.com/en/help/main/10.1/index.html#//0
 
 ### Measure tool
 ArcGIS The [Measure tool](http://help.arcgis.com/en/arcgisdesktop/10.0/help/index.html#//00s500000022000000) lets you measure geodesic line - the shortest line between any two points on the earth's surface on a spheroid (ellipsoid). There is an option for a **geodesic line** when you want to determine the shortest distance between two cities for an airplane's flight path. This is also known as a great circle line if based on a sphere rather than an ellipsoid.  
-![ArcGIS geodesic measure](arcgis-geodesic-measure.png).
+![[arcgis-geodesic-measure.png]]
 
 ### Copy parallel line
 ArcMap offers also [Copying parallel line](http://resources.arcgis.com/en/help/main/10.1/index.html#//01m700000028000000) tool. It allow  You to specify the method for how corners are created:
