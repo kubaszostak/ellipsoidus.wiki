@@ -1,2 +1,2 @@
 #howto
-![img](images/img.bmp)
+[[images/img.bmp]]
