@@ -8,7 +8,10 @@
 
 ### Legislation rules
 * [United Nations Convention on the Law of the Sea](http://www.un.org/depts/los/convention_agreements/convention_overview_convention.htm)
-* [C-51](http://iho.int/iho_pubs/IHO_Download.htm) - Manual on Technical Aspects of the UN Convention on the Law of the Sea.
 
 ### Metodology
+* [C-51](http://iho.int/iho_pubs/IHO_Download.htm) - Manual on Technical Aspects of the UN Convention on the Law of the Sea.
 * [MarBOUND](http://www.marineregions.org/eezmethodology.php) - Methodology for the creation of the Boundaries 
+* [REDUCING CONTENTIOUS ISSUES OF BASELINES ...](http://www.iho.int/mtg_docs/com_wg/ABLOS/ABLOS_Conf6/S4P3-P.pdf)
+* [UNCERTAINTY ISSUES IN THE GEODETIC DELIMITATION OF MARITIME BOUNDARIES](http://www.iho.int/mtg_docs/com_wg/ABLOS/ABLOS_Conf2/LEAHY.PDF)
+* [The Automated Delimitation of Maritime Boundaries – An Australian Perspective](http://coast.noaa.gov/mbwg/_pdf/biblio/collier.pdf)
