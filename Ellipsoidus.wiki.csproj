@@ -38,6 +38,7 @@
     <None Include="References\Publications.md" />
     <None Include="References\Software-applications.md" />
     <None Include="References\Software-libraries.md" />
+    <None Include="References\Spatial-data.md" />
     <None Include="_Sidebar.md" />
   </ItemGroup>
   <ItemGroup>
