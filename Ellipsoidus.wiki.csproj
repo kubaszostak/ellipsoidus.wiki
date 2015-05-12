@@ -46,6 +46,7 @@
     <Content Include="images\arc-densify-2.png" />
     <Content Include="images\arc-densify-3.png" />
     <Content Include="images\arc-densify-4.png" />
+    <Content Include="images\arc-densify.gif" />
     <Content Include="References\arcgis-geodesic-measure.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
