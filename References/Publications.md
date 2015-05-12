@@ -9,3 +9,6 @@
 ### Legislation rules
 * [United Nations Convention on the Law of the Sea](http://www.un.org/depts/los/convention_agreements/convention_overview_convention.htm)
 * [C-51](http://iho.int/iho_pubs/IHO_Download.htm) - Manual on Technical Aspects of the UN Convention on the Law of the Sea.
+
+### Metodology
+* [MarBOUND](http://www.marineregions.org/eezmethodology.php) - Methodology for the creation of the Boundaries 
