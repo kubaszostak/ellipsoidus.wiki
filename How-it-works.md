@@ -16,7 +16,7 @@ Ellipsoidus uses custom geometry types:
   * StartAzimuth
   * EndAzimuth
 
-They provide calculation precision than 1 mm. 
+They provide calculation precision better than 1 mm. 
   
 ### ﻿Generating offset line
 First, Ellipsoidus generates offset lines. 
