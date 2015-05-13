@@ -2,7 +2,7 @@ With Ellipsoidus You can made geodetic calculation on ellipsoid surface. Calcula
 
 
 ###Any questions? Something does not work as expected?
-Please visit the [FAQ](https://github.com/kubaszostak/ellipsoidus/wiki/FAQ). It may have the right answers for you.
+See [[how it works]] or visit the [FAQ](https://github.com/kubaszostak/ellipsoidus/wiki/FAQ) - it may have the right answers for you.
 
 
 ###Found a bug?
