@@ -16,3 +16,5 @@
 * [UNCERTAINTY ISSUES IN THE GEODETIC DELIMITATION OF MARITIME BOUNDARIES](http://www.iho.int/mtg_docs/com_wg/ABLOS/ABLOS_Conf2/LEAHY.PDF)
 * [The Automated Delimitation of Maritime Boundaries – An Australian Perspective](http://coast.noaa.gov/mbwg/_pdf/biblio/collier.pdf)
 * [Maritime boundaries](http://www.eea.europa.eu/data-and-maps/data/maritime-boundaries#tab-methodology) established through international conventions
+* [Maritime Boundary Definitions](http://www.ga.gov.au/scientific-topics/marine/jurisdiction/maritime-boundary-definitions)
+* [A Fully Automated Sea Boundary Delineator](https://www.academia.edu/5790917/A_Fully_Automated_Sea_Boundary_Delineator)
