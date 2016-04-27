@@ -13,3 +13,11 @@ ArcMap offers also [Copying parallel line](http://resources.arcgis.com/en/help/m
 * The mitered option extends line segments until they intersect. 
 * The rounded option adds a curved segment at the corner.  
 ![Copying parallel](http://resources.arcgis.com/en/help/main/10.1/01m7/GUID-F9F3DC76-F2AB-474C-B565-34818001DDEE-web.gif)
+
+### Construct Geodetic
+Construct Geodetic tool in ArcMap lets you construct geodetically-correct geometry. 
+* [More info on ArcGIS Blog...](https://blogs.esri.com/esri/arcgis/2010/05/24/geodesic-features-and-measurements-in-argis/)
+* [Creating geodetic features - ArcGIS Help](http://help.arcgis.com/en/arcgisdesktop/10.0/help/index.html#/Creating_geodetic_features/001t000003w7000000/)
+
+
+
